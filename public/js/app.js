@@ -1,4 +1,5 @@
-const API = "https://shopease-backend-qqm6.onrender.com/api";
+const API = "https://shopease-ecommerce-store-1.onrender.com/api";
+
 let currentUser = JSON.parse(localStorage.getItem("shopEaseUser")) || null;
 let products = [];
 let cart = [];
